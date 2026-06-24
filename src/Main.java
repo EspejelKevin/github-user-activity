@@ -107,8 +107,8 @@ public class Main {
     public static void showUserActivity(Map<String, List<String>> eventDetails) {
         System.out.println("\nYour github activity:");
         eventDetails.forEach((evenType, repos) -> {
-            String inRepos = repos.stream().distinct().collect(Collectors.joining());
-            System.out.println(repos.size() + " event(s) of type: '" + evenType + "' in " + inRepos);
+            String inRepos = repos.stream().distinct().collect(Collectors.joining(", "));
+            System.out.println(repos.size() + " event(s) of type: '" + evenType + "' in: " + inRepos);
         });
     }
 }
